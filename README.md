@@ -1,10 +1,10 @@
 # Among Us Story Mobile Quiz UI
 
-Paid client project: UX/UI for a mobile fan quiz game inspired by *Among Us*, focused on level progression, quick feedback, lives, monetization, and playful mobile interaction.
+Small freelance order: UX/UI for a mobile fan quiz game inspired by *Among Us*, focused on level progression, quick feedback, lives, monetization, and playful mobile interaction.
 
 ## Scope
 
-Figma design delivered to a client: the full screen flow, exported here as images.
+Figma design for a small client order: the full screen flow, exported here as images.
 
 ## Overview
 
@@ -103,7 +103,6 @@ Create a mobile quiz interface that:
 
 ## Outcome
 
-- The client accepted the design on the first presentation
 - It demonstrated strong UX logic, color discipline, and interaction design for a game-like product
 - It is one of the main case studies in my UX/UI portfolio
 
