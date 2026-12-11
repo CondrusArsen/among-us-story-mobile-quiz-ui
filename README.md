@@ -1,10 +1,10 @@
 # Among Us Story Mobile Quiz UI
 
-Small freelance order: UX/UI for a mobile fan quiz game inspired by *Among Us*, focused on level progression, quick feedback, lives, monetization, and playful mobile interaction.
+UX/UI designed by hand in Figma for a mobile fan quiz game inspired by *Among Us*, focused on level progression, quick feedback, lives, monetization, and playful mobile interaction.
 
 ## Scope
 
-Figma design for a small client order: the full screen flow, exported here as images.
+Figma design: the full screen flow, exported here as images.
 
 ## Overview
 
